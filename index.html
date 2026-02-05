@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Valentine Invitation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="confirmation">
+        <h1>Will You Be My Valentine?</h1>
+        <p>Let's make this day special together.</p>
+        <button id="yesBtn">Yes <span>❤️</span></button>
+        <button id="noBtn">No</button>
+    </div>
+    
+    <div id="welcome" class="hidden">
+        <h1>Hii Curry!,</h1>
+        <h2>Happy Valentine's Day in advance!!</h2>
+        <p>I made some plans for our first ever Valentine's Day together! scroll down to see them!</p>
+    </div>
+    
+    <!-- Galeri foto flip book, muncul setelah konfirmasi -->
+    <div id="photoGallery" class="gallery hidden">
+        <img src="photos/1.jpg" alt="photo 1">
+        <img src="photos/2.jpg" alt="photo 2">
+        <img src="photos/3.jpg" alt="photo 3">
+        <img src="photos/4.jpg" alt="photo 4">
+        <img src="photos/5.jpg" alt="photo 5">
+    </div>
+    
+    <div id="rundown" class="hidden">
+        <button id="downloadBtn" class="download-btn" title="Download Rundown">⬇️ Download</button>
+        <h2>Our Valentine's Day Rundown</h2>
+        <h3>Date: February 13, 2024</h3>
+        <ul>
+            <li id="activity1"><strong>10:00:</strong> Meet at Curry's House </li>
+            <li id="activity2"><strong>12:00:</strong> Sholjum di Albesd </li>
+            <li id="activity3"><strong>13:00:</strong> Lunch at Obihiro Nikudon </li>
+            <li id="activity4"><strong>15:00:</strong> Geser ke Summarecon Mall Serpong</li>
+            <li id="activity5"><strong>16:00:</strong> PHOTOBOOOTHHH!!!!</li>
+            <li id="activity6"><strong>17:30:</strong> Coffee Time! </li>
+            <li id="activity7"><strong>20:00:</strong> Go home cz im afraid youll be tired :< </3></li>
+        </ul>
+        <p>Cant wait to create memories with u!</p>
+    </div>
+
+    <!-- Modal untuk detail kegiatan -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p><strong>Detail:</strong> <span id="modal-description"></span></p>
+            <p id="modal-tips" style="display: none;"><strong>Tips:</strong> <span id="modal-tips-text"></span></p> <!-- Sembunyikan jika tidak ada tips -->
+            <p id="modal-location"><strong>Location:</strong> <a id="modal-link" href="#" target="_blank">View on Google Maps</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
